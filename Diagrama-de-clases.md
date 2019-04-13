@@ -1,0 +1,1 @@
+https://github.com/bryanbarb02/Proyecto-1_Scrabble/blob/master/Diagrama%20de%20Clases%20.jpg
